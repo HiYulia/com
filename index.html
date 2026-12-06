@@ -120,6 +120,9 @@ footer{background:#f5f4fa;color:#646274;border-color:var(--border)}
 .hero-portrait{position:relative;inset:auto;order:1;flex:0 1 480px;width:44%;max-width:480px;height:auto;aspect-ratio:358 / 267;object-fit:contain;object-position:center;align-self:center;margin:0;border:0;border-radius:0;box-shadow:none;z-index:1;mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);transform:none;transition:none}
 .hero:after{display:none}
 @media(max-width:640px){.hero{min-height:0;padding:130px 24px 40px;gap:28px;background:radial-gradient(ellipse at 50% 77%,#e8dff5 0%,#f7f3fc 45%,#fff 86%)}.hero-inner{flex:none;width:100%;max-width:none}.hero-portrait{flex:none;width:100%;max-width:420px;height:auto;margin:0;align-self:center;border-radius:0}.hero-intro{max-width:100%}}
+
+/* Give the desktop character a little more presence. */
+@media(min-width:900px){.hero-portrait{transform:scale(1.15);transform-origin:center}}
 </style>
 <meta content="Yulia Niu 的个人作品集：互动产品、数据科学项目与写作。Portfolio of interactive products, data science and writing." name="description"/></head>
 <body><a class="skip-link" data-en="Skip to work" data-zh="跳到作品" href="#projects">Skip to work</a>
