@@ -57,6 +57,21 @@ body{background:var(--bg)}.navbar{background:#101b17d9;border-color:var(--border
 
 .hero{min-height:780px;height:calc(100svh - 0px);max-height:1000px;padding-top:140px;text-align:left;background:#172720}.hero-portrait{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;z-index:-3}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c1c19db 0%,#0c1c1950 43%,transparent 70%),linear-gradient(0deg,#101b17 0%,transparent 32%);z-index:-2;pointer-events:none}.hero-inner{margin:0 0 0 5%;max-width:470px}.hero h1{font-size:clamp(44px,6vw,84px)}.hero-intro{margin:16px 0;max-width:420px}.studio-wordmark{top:70px;opacity:.18}.studio-laptop{position:absolute;width:min(420px,36vw);bottom:35px;left:6%;margin:0;transform-origin:center bottom}.studio-badge{display:none}.studio-label{line-height:1.6}.hero-cta{margin-top:8px}.screen-content strong{font-size:42px}
 @media(max-width:640px){.hero{height:850px;min-height:750px;padding:128px 22px 0}.hero-portrait{object-position:57% center}.hero:after{background:linear-gradient(180deg,#101b17b0 0%,transparent 50%,#101b17 100%)}.hero-inner{margin:0;max-width:100%}.hero h1{font-size:42px}.hero-intro{max-width:270px;font-size:14px}.studio-laptop{width:70vw;left:15%;bottom:28px}.screen-content strong{font-size:30px}.studio-wordmark{top:90px}.studio-label{font-size:10px}}
+
+/* Editorial portrait composition: clear face, quiet typography. */
+.hero{height:650px;min-height:600px;max-height:none;padding:150px max(6vw,24px) 70px;background:#14221f;display:flex;align-items:center;isolation:isolate}
+.hero-portrait{inset:0 0 0 auto;width:62%;height:100%;object-fit:cover;object-position:48% 42%;z-index:-3}
+.hero:after{background:linear-gradient(90deg,#14221f 0%,#14221f 32%,#14221fe0 40%,#14221f20 61%,transparent 80%);z-index:-2}
+.studio-wordmark,.studio-laptop,.studio-badge{display:none}
+.hero-inner{margin:0;max-width:440px;width:42%}
+.studio-label{font-size:11px;letter-spacing:.12em;color:#bcc9c1;margin-bottom:24px;max-width:320px}
+.hero h1{font-size:clamp(44px,5.5vw,76px);font-weight:500;letter-spacing:-.055em;line-height:1.05;margin-bottom:22px}
+.hero-intro{font-size:16px;line-height:1.8;max-width:340px;color:#c5cec8;margin:0 0 26px}
+.hero-cta{background:transparent;border:1px solid #b9c5bb;color:#f2f5ed;border-radius:6px;padding:12px 22px;font-size:14px}
+.hero-cta:hover{background:#f2f5ed;color:#14221f}
+.language-switch button[aria-pressed=true]{background:#d8e3d5;color:#14221f}
+:root{--accent:#d1dfca}
+@media(max-width:640px){.hero{height:auto;min-height:0;padding:128px 24px 0;display:block}.hero-inner{width:100%;max-width:none;padding-bottom:30px}.hero h1{font-size:48px;margin-bottom:14px}.studio-label{margin-bottom:16px;font-size:10px}.hero-intro{max-width:100%;font-size:15px;margin-bottom:20px}.hero-portrait{position:relative;display:block;inset:auto;width:calc(100% + 48px);margin:0 -24px;height:390px;object-position:50% 42%;z-index:0}.hero:after{display:none}}
 </style>
 <meta content="Yulia Niu 的个人作品集：互动产品、数据科学项目与写作。Portfolio of interactive products, data science and writing." name="description"/></head>
 <body><a class="skip-link" data-en="Skip to work" data-zh="跳到作品" href="#projects">Skip to work</a>
